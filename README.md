@@ -273,7 +273,7 @@ jev-superpowers/
 **Akash Priyadarshi**  
 Patna, Bihar, India  
 * GitHub: [@AkashPriyadarshii](https://github.com/AkashPriyadarshii)  
-* Portfolio: [akashpriyadarshi.is-a.dev](https://akashpriyadarshi.is-a.dev)  
+* Portfolio: [akashpriyadarshi.is-a.dev](https://akashpriyadarshi.is-a.dev) · Project page: [akashpriyadarshi.is-a.dev/projects/jev-superpowers/](https://akashpriyadarshi.is-a.dev/projects/jev-superpowers/)  
 * LinkedIn: [Akash Priyadarshi](https://linkedin.com/in/akashpriyadarshii)  
 * Resume: [akashpriyadarshii.github.io/Resume](https://akashpriyadarshii.github.io/Resume/)  
 
